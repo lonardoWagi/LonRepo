@@ -1,3 +1,4 @@
 Start Git
 second line in file.txt
 third line in file.txt
+Forth line in file.txt
