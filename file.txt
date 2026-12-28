@@ -4,3 +4,4 @@ third line in file.txt
 Forth line in file.txt
 Fifth line in file.txt
 Last line delete SSH key test
+bla bla vla 
